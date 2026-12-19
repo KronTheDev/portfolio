@@ -678,3 +678,81 @@ footer {
   .contact-chip { width: 100%; text-align: center; }
   .vision-break p { font-size: 1.25rem; }
 }
+
+/* ── Case study pages (expo.html) ── */
+.cs-page .nav-right { gap: 0.9rem; }
+.cs-brand { text-decoration: none; }
+.cs-lang { margin: 0; }
+.cs-hero { position: relative; z-index: 10; padding-top: 62px; }
+.cs-hero .inner { padding-bottom: 3.5rem; }
+.cs-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(2.6rem, 7vw, 4.2rem);
+  color: #fff;
+  letter-spacing: 3px;
+  margin: 0.4rem 0 1.2rem;
+}
+.cs-lede { font-size: 1.12rem; color: #cfcfcf; max-width: 760px; }
+.cs-status { color: #6675ff; font-size: 0.85rem; font-weight: 600; margin-top: 1rem; letter-spacing: 0.4px; }
+.cs-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.cs-stat {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  background: rgba(255, 255, 255, 0.025);
+  display: flex; flex-direction: column; gap: 0.3rem;
+}
+.cs-num { font-family: 'Orbitron', sans-serif; font-size: 1.35rem; color: #fff; }
+.cs-stat-label { color: #888; font-size: 0.8rem; line-height: 1.4; }
+.cs-note { color: #555; font-size: 0.75rem; margin-top: 1rem; }
+
+.cs-diagram { overflow-x: auto; margin: 0.5rem 0 2rem; -webkit-overflow-scrolling: touch; }
+.cs-diagram svg { display: block; width: 100%; min-width: 640px; height: auto; }
+.cs-diagram .d-node { fill: rgba(102, 117, 255, 0.07); stroke: #6675ff; stroke-width: 1.4; }
+.cs-diagram .d-edge { fill: rgba(255, 255, 255, 0.03); stroke: rgba(255, 255, 255, 0.22); stroke-width: 1; }
+.cs-diagram .d-line { stroke: rgba(255, 255, 255, 0.35); stroke-width: 1.3; fill: none; }
+.cs-diagram .d-arrowhead { fill: rgba(255, 255, 255, 0.55); }
+.cs-diagram text { font-family: 'Inter', system-ui, sans-serif; }
+.cs-diagram .d-title { font-family: 'Orbitron', sans-serif; font-size: 17px; fill: #fff; }
+.cs-diagram .d-sub { font-size: 11.5px; fill: #9aa0ff; }
+.cs-diagram .d-item { font-size: 13px; fill: #c8c8c8; }
+.cs-diagram .d-label { font-size: 13px; fill: #e0e0e0; }
+.cs-diagram .d-tiny { font-size: 10.5px; fill: #888; }
+
+.cs-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.cs-cols p { font-size: 0.9rem; }
+.cs-cols strong, .cs-decisions strong { color: #fff; }
+
+.cs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+.cs-card:hover { transform: none; }
+.cs-list ul { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+.cs-list li { color: #999; font-size: 0.87rem; line-height: 1.5; padding-left: 1rem; position: relative; }
+.cs-list li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: #6675ff; }
+
+.cs-decisions { list-style: none; counter-reset: dec; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.75rem 2.5rem; }
+.cs-decisions li { counter-increment: dec; position: relative; padding-left: 2.6rem; }
+.cs-decisions li::before {
+  content: counter(dec, decimal-leading-zero);
+  position: absolute; left: 0; top: -0.1rem;
+  font-family: 'VT323', monospace; font-size: 1.5rem; color: #6675ff;
+}
+.cs-decisions h3 { margin-bottom: 0.35rem; }
+.cs-decisions p { font-size: 0.9rem; }
+
+.cs-stack { margin-bottom: 3rem; }
+.cs-built-h { margin-top: 0.5rem; }
+.cs-built { max-width: 780px; margin-top: 0.8rem; }
+.cs-cta { justify-content: flex-start; margin-top: 2rem; }
+
+@media (max-width: 600px) {
+  .cs-page .brand { font-size: 0.8rem; }
+  .cs-page .topbar .cv-btn { display: none; }
+  .cs-lang .lang-btn { padding: 0.3rem 0.5rem; }
+  .cs-stats { grid-template-columns: 1fr 1fr; }
+  .cs-grid, .cs-decisions { grid-template-columns: 1fr; }
+}

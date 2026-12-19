@@ -2,7 +2,7 @@
 
 Personal portfolio and CV of **Andrew Pie (KronTheDev)**, live at [kronthedev.xyz](https://kronthedev.xyz).
 
-The site presents my projects, experience and skills in English, French and Ukrainian, with a printable CV in each language.
+The site presents my projects, experience and skills, with an in-depth case study of Expo, my personal AI system, in English, French and Ukrainian, with a printable CV in each language.
 
 ## Features
 
@@ -17,6 +17,7 @@ The site presents my projects, experience and skills in English, French and Ukra
 |---|---|
 | `index.html` | Single-page layout: hero, about, skills, projects, experience, contact |
 | `style.css`, `script.js` | Styling and interactive behaviour |
+| `expo.html`, `case.js` | Expo case study (generated) and its language switch |
 | `translations.js` | Generated page text for all three languages |
 | `cv.html`, `cv.fr.html`, `cv.uk.html` | Printable CVs (generated content) |
 | `tools/locales/` | Source text: `en.py`, `fr.py`, `uk.py` |
